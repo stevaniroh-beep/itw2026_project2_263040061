@@ -1,100 +1,110 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content ="Hello Waffle - waffle hangat dengan topping lezat">
-    <title>Hello Waffle</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content ="Hello - menyajikan waffle hangat, manis, dan fresh setiap hari.">
+    <title> Beranda - Hello Waffle</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     
     <header>
         <nav aria-label="Navigasi utama">
-            <a href="beranda">Hello Waffle</a>
+            <a href="index.html">Hello Waffle</a>
+
             <ul>
-                <li><a href="beranda">Beranda</a></li>
-                <li><a href="menu">Menu></a></li>
-                <li><a href="tentang">Tentang</a></li>
-                <li><a href="kontak">Kontak</a></li>
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
 
             </ul>
         </nav>
     </header>
 
     <main>
-        <section id="beranda">
-            <div>
-                <p>Waffle hangat untuk hari cerah</p>
-                <h1>Rasa Manis yang Membuat Harimu Lebih Ceria</h1>
-                <p>Nikmati waffle lezat yang dibuat fresh dari bahan pilihan dan disajikan dengan topping favoritmu.</p>
-                <a href="#menu">Lihat Menu</a>
-            </div>
+    <section class="hero">
+        <div class="hero-content">
+            <p>Waffle hangat untuk hari cerah</p>
+            <h1>Rasa Manis yang Membuat Harimu Lebih Ceria</h1>
+            <p>Nikmati waffle fresh dengan topping lezat yang dibuat  khusus untuk menemani hari-harimu.</p>
+            <a class="button" href="menu.html">Lihat Menu</a>
+        </div>
 
-            <div>
-                <img src="img/hero-hello-waffle.jpeg" alt="Waffle Hello Waffle" width="600" height="600">
-            </div>
-        </section>
+        <div class="hero-image">
+            <img src="img/hero-hello-waffle.jpeg"
+                alt="Waffle hangat Hello Waffle dengan topping">
+        </div>
+    </section>
 
-        <section id="menu">
-            <header>
-                <p>Menu Pilihan</p>
-                <h2>Waffle Favorit</h2>
-                <p>Pilih rasa favoritmu atau coba kombinasi baru hari ini.</p>
-            </header>
+    <section class="menu-favorit">
+        <header class="section-heading">
+            <p>Menu Pilihan</p>
+            <h2>Waffle Favorit</h2>
+            <p>Pilih rasa favoritmu atau coba kombinasi baru hari ini.</p>
+        </header>
 
-            <article>
-                <img src="img/menu-classic-waffle.jpeg" alt="Classic waffle" width="400" height="300">
-                <h3>Classic Waffle </h3>
+        <div class="menu-grid">
+            <article class="menu-card">
+                <img src="img/menu-classic-waffle.jpeg"
+                    alt="Classic waffle dengan mentega dan sirup maple">
+                <h3>Classic Waffle</h3>
                 <p>Waffle lembut dengan mentega dan sirup maple.</p>
-                <p><strong>Rp25.000</strong></p>
+                <p class="price">Rp25.000</p>
+                <a href="kontak.html">Pesan Sekarang</a>
             </article>
 
-            <article>
-                <img src="img/menu-chocolate-waffle.jpeg" alt="Chocolate waffle" width="400" height="300">
+            <article class="menu-card">
+                <img src="img/menu-chocolate-waffle.jpeg"
+                    alt="Chocolate waffle dengan saus cokelat">
                 <h3>Chocolate Waffle</h3>
-                <p>Waffle cokelat dengan saus cokelat dan cokelat parut. </p>
-                <p><strong>Rp30.000</strong></p>
+                <p>Waffle cokelat dengan saus cokelat dan cokelat parut.</p>
+                <p class="price">Rp30.000</p>
+                <a href="kontak.html">Pesan Sekarang</a>
             </article>
 
-            <article>
-                <img src="img/menu-strawberry-waffle.jpeg" alt="Strawberry waffle" width="400" height="300">
+            <article class="menu-card">
+                <img src="img/menu-strawberry-waffle.jpeg"
+                    alt="Strawberry waffle dengan whipped cream">
                 <h3>Strawberry Waffle</h3>
                 <p>Waffle segar dengan stroberi dan whipped cream.</p>
-                <p><strong>Rp32.000</strong></p>
+                <p class="price">Rp32.000</p>
+                <a href="kontak.html">Pesan Sekarang</a>
             </article>
-        </section>
+        </div>
+    </section>
 
-        <section id="tentang">
-            <div>
-                <img src="img/tentang-toko.jpeg" alt="Toko Hello Waffle" width="600" height="400">
-            </div>
+    <section class="tentang-ringkas">
+        <div class="tentang-image">
+            <img src="img/tentang-toko.jpeg"
+                alt="Suasana toko Hello Waffle">
+        </div>
 
-            <div>
-                <p>Propil Kami</p>
-                <h2>Dibuat fresh, Disajikan Hangat</h2>
-                <p>Hello waflle hadir untuk membawa kebahagian lewat setiap gigitan. Kami menggunakan bahan berkualitas dan membuat waffle secara fresh untuk setiap pesanan.</p>
+        <div class="tentang-content">
+            <p>Tentang Kami</p>
+            <h2>Dibuat Fresh, Disajikan Hangat</h2>
+            <p>Hello Waffle hadir untuk membawa kebahagiaan lewat setiap gigitan.
+                Setiap waffle dibuat menggunakan bahan berkualitas dan disajikan
+                fresh untuk setiap pesanan.</p>
 
-                <ul>
-                    <li>Bahan segar dan berkuliatas </li>
-                    <li>Dibuat fresh setiap hari </li>
-                    <li>Banyak pilihan topping </li>
+            <ul>
+                <li>Bahan segar dan berkualitas</li>
+                <li>Dibuat fresh setiap hari</li>
+                <li>Banyak pilihan topping</li>
+            </ul>
 
-                </ul>
-            </div>
-        </section>
+            <a href="tentang.html">Selengkapnya</a>
+        </div>
+    </section>
 
-        <section id="kontak">
-            <h2>Pesan Waffle Favoritmu</h2>
-
-            <address>
-                <p><strong>Alamat</strong> Jl. Raya Jatinangor No.150, Bandung.</p>
-                <p><strong>Jam buka</strong> Setiap hari, 09.00 - 21.00</p>
-                <p><strong>Telepon</strong> <a href="tel:+628882218873">0888-2218-873</a></p>
-                <p><strong>Emaill</strong> <a href="mailto:hello@hellowaffle.com"></a></p>
-            
-            </address>
-        </section>
-    </main>
+    <section class="ajak-pesan">
+        <h2>Siap menikmati waffle favoritmu?</h2>
+        <p>Pilih menu favoritmu dan pesan langsung melalui halaman kontak.</p>
+        <a href="kontak.html">Pesan Sekarang</a>
+    </section>
+</main>
 
     <footer>
             <p>&copy; 2026 Hello Waffle. Semua hak dilindungi.</p>
