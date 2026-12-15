@@ -63,3 +63,64 @@ header nav ul a.active {
 
 }
 
+main {
+    min-width: 70vh;
+}
+
+.hero {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content p:first-child {
+    color: #c56b32;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 {
+    margin-bottom: 20px;
+    color: #6f3f20;
+    font-size: 48px;
+    line-height: 1,2;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 16px;
+    display: block;
+}
+
+.button,
+.hero-content a {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    background-color: #c56b32;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button:hover,
+.hero-content a:hover {
+    background-color: #6f3f20;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+}
+
